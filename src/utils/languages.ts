@@ -1,4 +1,4 @@
-const languageArray = ['en', 'fr', 'hi', 'es', 'zh'];
+const languageArray = ['en', 'fr', 'hi', 'es', 'zh', 'ar'];
 
 const languages = [
   {
@@ -25,6 +25,11 @@ const languages = [
     code: 'zh',
     name: '中國人', // chinese (traditional)
     country_code: 'cn',
+  },
+  {
+    code: 'ar',
+    name: 'العربية', // arabic
+    country_code: 'eg',
   },
 ];
 
